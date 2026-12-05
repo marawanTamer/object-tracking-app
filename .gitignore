@@ -1,0 +1,17 @@
+# Virtual environment
+.env/
+venv/
+.venv/
+
+# macOS / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local data (large videos)
+Data/
