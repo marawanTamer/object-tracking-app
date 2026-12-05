@@ -2,3 +2,4 @@ numpy
 matplotlib
 opencv-python-headless
 streamlit
+imageio-ffmpeg
